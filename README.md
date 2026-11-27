@@ -67,3 +67,12 @@ All main API endpoints were tested using Postman.
 
 ## 8. Conclusion
 The Finance and Expense Management API provides a simple way to manage income and expenses. It uses Flask for backend development and SQLite for database management.
+## Additional API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /categories | View categories |
+| POST | /categories | Add category |
+| GET | /budgets | View budgets |
+| POST | /budgets | Add budget |
+| GET | /spending-stats | View spending statistics |
